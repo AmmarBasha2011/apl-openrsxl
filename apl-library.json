@@ -2,7 +2,7 @@
   "name": "openrsxl",
   "package": "openrsxl",
   "version": "1.0.0",
-  "title": "مكتبة openrsxl — مكتبة openrsxl للغة APL للغة APL",
+  "title": "مكتبة openrsxl للغة APL",
   "description": "مكتبة openrsxl للغة APL. كلمات عربية للغة APL تلف حزمة openrsxl.",
   "entry": "openrsxl_funcs.py",
   "license": "PSF-2.0",
