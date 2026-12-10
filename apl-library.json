@@ -1,20 +1,20 @@
 {
-  "name": "openrsxl",
-  "package": "openrsxl",
-  "version": "1.0.0",
-  "title": "مكتبة openrsxl للغة APL",
-  "description": "مكتبة openrsxl للغة APL. كلمات عربية للغة APL تلف حزمة openrsxl.",
-  "entry": "openrsxl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openrsxl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openrsxl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openrsxl"
+ "name": "openrsxl",
+ "package": "openrsxl",
+ "version": "1.0.0",
+ "title": "مكتبة openrsxl للغة APL",
+ "description": "قراءة ملفات Excel وكتابتها بسرعة بأسماء عربية: الخلايا والعلاقات والتنسيق.",
+ "entry": "openrsxl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openrsxl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openrsxl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openrsxl"
 }
